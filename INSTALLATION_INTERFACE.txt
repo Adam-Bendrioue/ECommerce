@@ -1,0 +1,11 @@
+ECommerce — Dark Technology / Stencil + Arial Black
+
+1. Extraire le ZIP.
+2. Copier les dossiers public et resources dans C:\Users\bendr\Herd\ecommerce et accepter le remplacement des fichiers.
+3. Dans le terminal du projet : php artisan view:clear
+4. Actualiser le navigateur avec Ctrl+F5.
+
+BIENVENUE : Stencil, grand, bleu, centre.
+Chez ECommerce : Arial Black, blanc, sous le titre, aligne a droite du titre.
+Les polices utilisent celles installees sur le systeme, avec polices de secours.
+Les photos locales existantes restent intactes. Aucun changement MySQL, migrations, routes ou controleurs.

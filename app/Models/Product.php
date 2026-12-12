@@ -1,0 +1,27 @@
+<?php
+
+namespace App\Models;
+
+use Illuminate\Database\Eloquent\Factories\HasFactory;
+use Illuminate\Database\Eloquent\Model;
+
+class Product extends Model
+{
+    use HasFactory;
+    protected $fillable = ['name', 'description', 'price', 'category_id', 'image', 'stock', 'compare_at_price'];
+
+    public function category()
+    {
+        return $this->belongsTo(Category::class);
+    }
+
+    public function reviews() { return $this->hasMany(Review::class); }
+    public function getBrandAttribute(): string {
+        $parts = explode(' · ', $this->category?->name ?? '', 2);
+        return $parts[1] ?? 'Autre';
+    }
+    public function getOnSaleAttribute(): bool {
+        return $this->compare_at_price !== null && (float)$this->compare_at_price > (float)$this->price;
+    }
+    protected $casts = ['price' => 'decimal:2', 'compare_at_price'=>'decimal:2', 'stock'=>'integer'];
+}

@@ -1,0 +1,33 @@
+﻿ECOMMERCE — MISE A JOUR DU PROJET EXISTANT
+==========================================
+
+1. Fermer le serveur Laravel avec Ctrl+C dans SON terminal. Docker reste ouvert.
+2. Sauvegarder le dossier ecommerce et, si nécessaire, exporter shoppingDB depuis phpMyAdmin (http://localhost:8081 > shoppingDB > Exporter > SQL).
+3. Copier le contenu du ZIP dans C:\Users\bendr\Herd\ecommerce, en fusionnant les dossiers et en acceptant les remplacements. Ne pas copier le dossier parent du ZIP. Ne pas supprimer vendor, bootstrap, .env ni les migrations d'origine.
+4. Dans .env, vérifier APP_NAME=ECommerce, DB_CONNECTION=mysql, DB_HOST=127.0.0.1, DB_PORT=3307, DB_DATABASE=shoppingDB, DB_USERNAME=root et DB_PASSWORD=root (configuration locale existante).
+5. Dans le terminal de VS Code :
+   cd "C:\Users\bendr\Herd\ecommerce"
+   php artisan optimize:clear
+   php artisan migrate
+
+6. ATTENTION : la commande suivante remplace le catalogue (supprime les autres produits et leurs lignes de panier ; conserve les utilisateurs et les commandes historiques avec leur nom et prix). Ne la lancez qu'après sauvegarde si nécessaire.
+   php artisan db:seed --class=ReplaceCatalogueSeeder
+   php artisan db:seed
+   Les seeders classiques ne suppriment rien.
+
+7. Télécharger les 10 photos réelles référencées, depuis Windows :
+   powershell -ExecutionPolicy Bypass -File .\scripts\download-photos.ps1
+   Le ZIP contient le manifeste, les liens, les crédits et les illustrations de secours, pas les fichiers photo distants. Le script requiert une connexion Internet. Si un téléchargement échoue, ouvrir le lien source affiché et enregistrer la photo sous le nom indiqué dans public/images/products. La boutique utilise aussi la miniature distante en secours puis l'illustration locale si indisponible.
+
+8. Lancer :
+   php artisan serve
+   Ouvrir http://127.0.0.1:8000 et actualiser Ctrl+F5.
+
+9. Vérifier :
+   php artisan route:list
+   php artisan view:cache
+   Vérifier phpunit.xml (DB_CONNECTION=sqlite et DB_DATABASE=:memory:) AVANT php artisan test, afin de ne pas utiliser MySQL pour les tests. Exécuter ensuite php artisan test.
+
+Comptes locaux : admin@ecommerce.test et client@ecommerce.test / ECommerce2026! (si les mots de passe n'ont pas été modifiés autrement). Ces identifiants sont exclusivement pour une démonstration locale. Le seeder conserve les mots de passe personnels déjà modifiés.
+
+10. Avant GitHub : ne jamais publier .env ou un token ; vérifier git status. Le code d'origine utilise Laravel, Eloquent, Blade, Sanctum, Gates et Policies. Aucune réinstallation n'est requise. Les données de catalogue sont fictives et correspondent à 10 modèles, trois états chacun, pour respecter les 30 produits et les 10 catégories du TP4.

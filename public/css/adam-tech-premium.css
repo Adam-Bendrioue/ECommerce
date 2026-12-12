@@ -1,0 +1,18 @@
+/* Adam-Tech Premium enhancements */
+.brand, .logo-brand { display:flex; align-items:center; gap:12px; text-decoration:none; }
+.brand img, .logo-brand img, .site-logo-round { width:42px; height:42px; border-radius:999px; object-fit:cover; display:block; box-shadow:0 8px 20px rgba(0,0,0,.18); border:2px solid rgba(255,255,255,.15); background:#e71d36; }
+.brand span, .logo-brand span { font-weight:800; }
+.product-card, .panel, .detail, .category-card, .family-card, .hero, .welcome-hero, .section { transition: transform .35s ease, box-shadow .35s ease, opacity .6s ease, filter .35s ease; }
+.product-card:hover, .category-card:hover, .family-card:hover { transform: translateY(-8px); box-shadow:0 16px 40px rgba(0,0,0,.18); }
+.image-wrap, .detail-art { overflow:hidden; border-radius:18px; }
+.image-wrap img, .detail-art img, .product-art { transition: transform .45s ease, filter .35s ease; }
+.product-card:hover .image-wrap img, .product-card:hover .product-art, .detail:hover .detail-art img { transform: scale(1.05); }
+.product-art.real-photo { width:100%; height:100%; object-fit:contain; background:linear-gradient(180deg, rgba(255,255,255,.98), rgba(245,247,252,.98)); padding:18px; border-radius:18px; }
+.hero, .welcome-hero { position:relative; overflow:hidden; }
+.hero::before, .welcome-hero::before { content:""; position:absolute; inset:0; background:radial-gradient(circle at 15% 20%, rgba(53,110,255,.20), transparent 35%), radial-gradient(circle at 85% 30%, rgba(255,66,107,.18), transparent 30%); pointer-events:none; }
+body.adamtech-loaded .hero-copy, body.adamtech-loaded .welcome-copy, body.adamtech-loaded .hero h1, body.adamtech-loaded .welcome-title { animation: adamFadeUp .9s ease both; }
+body.adamtech-loaded .hero-art, body.adamtech-loaded .welcome-visual { animation: adamFadeScale 1s ease .15s both; }
+.reveal-item { opacity:0; transform: translateY(22px); }
+.reveal-item.is-visible { opacity:1; transform:none; }
+@keyframes adamFadeUp { from { opacity:0; transform: translateY(18px); } to { opacity:1; transform:none; } }
+@keyframes adamFadeScale { from { opacity:0; transform: translateY(12px) scale(.97); } to { opacity:1; transform:none; } }

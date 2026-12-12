@@ -1,0 +1,11 @@
+RESTAURATION AVANT ADAMTECH PREMIUM FINAL PACK
+Version reconstruite des archives précédentes : navigation professionnelle, bannière blanche Stencil, ancien favicon orange et catalogue précédent. Aucun ajout du dernier pack.
+
+1. Arrêter php artisan serve. Renommer le dossier ecommerce actuel en ecommerce_avant_restauration (ne rien supprimer).
+2. Extraire ce ZIP dans Herd. Ouvrir le nouveau dossier ecommerce.
+3. Copier le fichier .env depuis ecommerce_avant_restauration. Copier aussi les fichiers locaux du dossier public/images/products depuis ce dossier si leur contenu correspond au catalogue précédent (en particulier sources.json, que le dernier pack ne modifiait pas).
+4. Docker Desktop doit rester démarré. Dans le nouveau dossier : composer install, php artisan optimize:clear, php artisan serve.
+5. Ctrl+F5 dans le navigateur.
+
+Ne pas exécuter de seeder, migrate:fresh, db:wipe, ni docker compose down -v. Le dernier pack a pu modifier des lignes dans MySQL. Ce ZIP ne restaure pas la base, et ne contient pas les photos téléchargées sur le PC, ni vendor, ni .env. Les liens d'image antérieurs sont présents; l'ancien installateur photo est inclus à titre facultatif.
+Le dossier adam-tech-backup-* dans l'ancien projet contient des copies des fichiers modifiés par le dernier installateur. Garder ce dossier.

@@ -1,0 +1,145 @@
+/* Dark Technology — local Stencil title, no font files distributed. */
+:root {
+  color-scheme: dark;
+  --ink:#f1f5ff; --muted:#a6b5cb; --paper:#0b101a; --line:#2a3950;
+  --accent:#60a5fa; --soft:#151e2e;
+  --pro-ink:var(--ink); --pro-muted:var(--muted); --pro-blue:var(--accent);
+  --pro-line:var(--line); --pro-soft:var(--soft);
+}
+body { background:radial-gradient(ellipse at 50% 0,#172741 0,transparent 550px),var(--paper); color:var(--ink); font-family:"Segoe UI",system-ui,sans-serif; }
+.topbar { background:#0d1422f5; color:var(--ink); border-color:var(--line); }
+.nav nav { color:#c1cde0; }
+.nav nav a:hover,.brand span,.tile-link,.back,.photo-note a { color:var(--accent); }
+.main { padding-top:32px; }
+.button { background:#2563eb; color:#fff; border-color:transparent; }
+.button:hover { background:#1d4ed8; color:#fff; }
+.button.outline,.button.light,.account .outline { color:#e2eaff; background:#172337; border-color:#3a4b66; }
+.button.outline:hover,.button.light:hover,.account .outline:hover { background:#253752; color:#fff; }
+.button.danger { background:#441e2a; color:#ffb4b4; border-color:#723746; }
+.button.danger:hover { background:#632535; color:#fff; }
+.welcome-hero { display:grid; grid-template-columns:minmax(0,1fr) minmax(0,1.12fr); gap:26px 44px; padding:clamp(25px,4.5vw,60px); background:radial-gradient(ellipse at 80% 30%,#223d69 0,transparent 65%),linear-gradient(135deg,#111b2d,#141d30); border:1px solid #334867; text-align:left; box-shadow:0 28px 65px #0004; }
+.welcome-heading { grid-column:1/-1; text-align:center; min-width:0; }
+.welcome-kicker { color:#b7c8e0; justify-content:center; font-size:11px; }
+.welcome-heading h1 { font-family:"Stencil","Stencil Std",Impact,serif; font-weight:400; font-size:clamp(29px,7.6vw,100px); line-height:1.08; letter-spacing:.015em; margin:17px 0 4px; color:#60a5fa; text-shadow:0 0 34px #2563eb55; overflow-wrap:normal; }
+.welcome-copy { align-items:flex-start; min-width:0; }
+.welcome-subtitle { font-size:clamp(27px,3.7vw,52px); line-height:1.13; color:#f8fbff; margin:0 0 16px; }
+.welcome-copy p { margin:0 0 26px; max-width:490px; color:#bdcbe0; }
+.welcome-actions { justify-content:flex-start; }
+.welcome-visual { min-width:0; width:100%; aspect-ratio:16/10; min-height:240px; border:1px solid #3a4d6c; border-radius:22px; background:#132137; box-shadow:0 18px 40px #0004; }
+.welcome-visual .welcome-photo { object-fit:cover; }
+.welcome-meta { grid-column:1/-1; text-align:center; color:#afc1db; border-top:1px solid #34465e; padding-top:19px; margin-top:0; }
+.hero { background:var(--soft); color:var(--ink); }
+.eyebrow,.eyebrow.muted { color:#8ebaff; }
+.family-tile,.family-tile:hover { background:#151f30; border:1px solid var(--line); }
+.family-tile:hover { border-color:#5c91d5; transform:translateY(-2px); }
+.family-image,.product-card .image-wrap,.detail-art { background:#e6edf6; }
+.family-image img.product-art,.product-card .product-art { mix-blend-mode:multiply; }
+.family-copy p,.muted,.price small,.pagination { color:var(--muted); }
+.family-nav a { background:#172337; color:#c7d5e9; border:1px solid #2d3e56; }
+.family-nav a.selected { background:#2563eb; color:white; border-color:#2563eb; }
+.family-nav a:hover { background:#253a59; color:#fff; }
+.family-nav a.selected:hover { background:#1d4ed8; }
+.filters,.product-card,.panel,.auth-panel,.form-panel,.category-card,.stats .panel,.empty { background:#151e2e; border:1px solid var(--line); }
+.product-card:hover { border-color:#5477a8; box-shadow:0 18px 38px #0005; }
+.card-content .tag { color:#92bfff; }
+.price,.total strong,.stats strong { color:#f1f5ff; }
+input:not([type=hidden]),textarea,select,.form-panel input,.form-panel textarea,.form-panel select { background:#0d1523; color:#edf4ff; border-color:#3a4b66; }
+input::placeholder,textarea::placeholder { color:#8d9db6; }
+th { background:#1c2a3f; color:#b9c9df; }
+td,th,.total { border-color:var(--line); }
+.field-error { color:#ff9da7; }
+.alert.success { color:#baf4ce; background:#153525; border-color:#315c45; }
+.alert.error { color:#ffd0d0; background:#3c202b; border-color:#79404a; }
+.store-footer,footer { background:#0b121f; color:var(--muted); border-color:var(--line); }
+.footer-main h3,.foot strong { color:var(--ink); }
+.footer-main>div>a:not(.brand) { color:var(--muted); }
+.footer-main>div>a:hover { color:var(--accent); }
+@media(max-width:760px) { .welcome-hero { grid-template-columns:1fr; gap:22px; padding:25px; } .welcome-heading h1 { font-size:clamp(28px,9vw,68px); } .welcome-copy { align-items:center; text-align:center; } .welcome-actions { justify-content:center; } .welcome-visual { min-height:0; aspect-ratio:16/10; } }
+@media(max-width:480px) { .welcome-hero { padding:20px 14px; } .welcome-heading h1 { font-size:clamp(24px,8.7vw,43px); letter-spacing:0; } .welcome-kicker { letter-spacing:1.2px; } }
+@media(prefers-reduced-motion:reduce) { .family-tile:hover { transform:none; } }
+
+/* Titre Stencil, sous-titre Arial Black aligne au bord droit du titre. */
+.welcome-title-group { display:inline-flex; flex-direction:column; align-items:stretch; max-width:100%; }
+.welcome-heading h1 { font-size:clamp(26px,7.6vw,110px); margin:20px 0 0; }
+.welcome-heading .welcome-subtitle { font-family:"Arial Black",Arial,sans-serif; font-size:clamp(20px,4.2vw,58px); font-weight:900; color:#ffffff; text-align:right; width:100%; margin:8px 0 20px; letter-spacing:-1px; line-height:1.13; }
+.welcome-copy .welcome-client { color:#a7c9ff; font-weight:700; margin-bottom:12px; }
+@media(max-width:600px) { .welcome-heading h1 { font-size:clamp(24px,8vw,48px); letter-spacing:0; } .welcome-heading .welcome-subtitle { font-size:clamp(18px,4.5vw,22px); margin-bottom:10px; } }
+
+
+/* Illustration de fond sur toute la bannière d'accueil. */
+.welcome-hero {
+    min-height: clamp(590px, 55vw, 740px);
+    grid-template-columns: minmax(0, 1fr) minmax(0, 1.1fr);
+    grid-template-rows: auto 1fr auto;
+    background-color: #0b1428;
+    background-image:
+        linear-gradient(180deg, rgba(8,16,32,.83) 0%, rgba(8,16,32,.38) 31%, transparent 56%, rgba(8,16,32,.78) 100%),
+        linear-gradient(90deg, rgba(8,16,32,.96) 0%, rgba(8,16,32,.83) 25%, rgba(8,16,32,.26) 51%, rgba(8,16,32,.07) 100%),
+        url("../images/hero.jpg");
+    background-size: cover;
+    background-position: center;
+    background-repeat: no-repeat;
+}
+.welcome-heading h1 {
+    text-shadow: 0 3px 18px #030916, 0 0 30px #2563eb66;
+}
+.welcome-heading .welcome-subtitle {
+    text-shadow: 0 3px 18px #030916;
+}
+.welcome-hero .welcome-copy {
+    grid-column: 1;
+    align-self: center;
+    align-items: flex-start;
+    max-width: 530px;
+    text-align: left;
+}
+.welcome-hero .welcome-copy p {
+    color: #f0f5ff;
+    margin-left: 0;
+    margin-right: 0;
+    text-shadow: 0 2px 7px #000;
+}
+.welcome-hero .welcome-copy .welcome-client { color: #b8d7ff; }
+.welcome-hero .welcome-meta { color: #e0eaff; border-color: #b1c7ed45; }
+@media (max-width: 760px) {
+    .welcome-hero {
+        min-height: 610px;
+        grid-template-columns: minmax(0,1fr);
+        grid-template-rows: auto 1fr auto;
+        background-image:
+            linear-gradient(180deg, rgba(8,16,32,.88) 0%, rgba(8,16,32,.32) 32%, rgba(8,16,32,.86) 70%, rgba(8,16,32,.95) 100%),
+            url("../images/hero.jpg");
+        background-position: center;
+    }
+    .welcome-hero .welcome-copy {
+        align-self: end;
+        align-items: center;
+        text-align: center;
+        max-width: none;
+        padding-top: 125px;
+    }
+    .welcome-hero .welcome-actions { justify-content: center; }
+}
+
+/* Correction finale : fond pleine surface et titre blanc, sans changer la disposition. */
+.welcome-hero {
+    background-image: linear-gradient(90deg, rgba(4,12,30,.66), rgba(4,12,30,.30) 52%, rgba(4,12,30,.20)), url("../images/hero.jpg");
+    background-size: cover;
+    background-position: center;
+    background-repeat: no-repeat;
+    background-origin: border-box;
+    background-clip: border-box;
+}
+.welcome-hero .welcome-heading h1 {
+    color: #ffffff;
+    text-shadow: 0 4px 20px rgba(0,0,0,.65);
+}
+.welcome-hero .welcome-subtitle {
+    color: #ffffff;
+    text-shadow: 0 4px 15px rgba(0,0,0,.65);
+}
+@media (max-width:760px) {
+    .welcome-hero {
+        background-image: linear-gradient(180deg, rgba(4,12,30,.55), rgba(4,12,30,.26) 36%, rgba(4,12,30,.76) 75%, rgba(4,12,30,.86)), url("../images/hero.jpg");
+    }
+}

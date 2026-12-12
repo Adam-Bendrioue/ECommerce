@@ -1,0 +1,256 @@
+{
+  "categories": [
+    {
+      "name": "Smartphones · Samsung",
+      "description": "Smartphones de la marque Samsung."
+    },
+    {
+      "name": "Smartphones · Huawei",
+      "description": "Smartphones de la marque Huawei."
+    },
+    {
+      "name": "Smartphones · Oppo",
+      "description": "Smartphones de la marque Oppo."
+    },
+    {
+      "name": "Smartphones · iPhone",
+      "description": "Smartphones de la marque iPhone."
+    },
+    {
+      "name": "Ordinateurs · Apple",
+      "description": "Ordinateurs de la marque Apple."
+    },
+    {
+      "name": "Ordinateurs · Dell",
+      "description": "Ordinateurs de la marque Dell."
+    },
+    {
+      "name": "Ordinateurs · Lenovo",
+      "description": "Ordinateurs de la marque Lenovo."
+    },
+    {
+      "name": "Montres · Apple",
+      "description": "Montres de la marque Apple."
+    },
+    {
+      "name": "Montres · Samsung",
+      "description": "Montres de la marque Samsung."
+    },
+    {
+      "name": "Montres · Huawei",
+      "description": "Montres de la marque Huawei."
+    }
+  ],
+  "products": [
+    {
+      "name": "Samsung Galaxy S24 — Neuf",
+      "description": "Samsung Galaxy S24. Offre de démonstration : neuf. Photo indicative du modèle ; prix fictif en DH.",
+      "price": 6499,
+      "category": "Smartphones · Samsung",
+      "image": "samsung-s24.jpg"
+    },
+    {
+      "name": "Huawei P60 Pro — Neuf",
+      "description": "Huawei P60 Pro. Offre de démonstration : neuf. Photo indicative du modèle ; prix fictif en DH.",
+      "price": 4999,
+      "category": "Smartphones · Huawei",
+      "image": "huawei-p60.jpg"
+    },
+    {
+      "name": "Oppo Reno 6 Pro+ — Neuf",
+      "description": "Oppo Reno 6 Pro+. Offre de démonstration : neuf. Photo indicative du modèle ; prix fictif en DH.",
+      "price": 2799,
+      "category": "Smartphones · Oppo",
+      "image": "oppo-reno6.jpg"
+    },
+    {
+      "name": "iPhone 15 — Neuf",
+      "description": "iPhone 15. Offre de démonstration : neuf. Photo indicative du modèle ; prix fictif en DH.",
+      "price": 6999,
+      "category": "Smartphones · iPhone",
+      "image": "iphone-15.jpg"
+    },
+    {
+      "name": "MacBook Air M2 — Neuf",
+      "description": "MacBook Air M2. Offre de démonstration : neuf. Photo indicative du modèle ; prix fictif en DH.",
+      "price": 10999,
+      "category": "Ordinateurs · Apple",
+      "image": "macbook-air-m2.jpg"
+    },
+    {
+      "name": "Dell XPS 13 (2017) — Neuf",
+      "description": "Dell XPS 13 (2017). Offre de démonstration : neuf. Photo indicative du modèle ; prix fictif en DH.",
+      "price": 4499,
+      "category": "Ordinateurs · Dell",
+      "image": "dell-xps13.png"
+    },
+    {
+      "name": "Lenovo ThinkPad T14 Gen 2 — Neuf",
+      "description": "Lenovo ThinkPad T14 Gen 2. Offre de démonstration : neuf. Photo indicative du modèle ; prix fictif en DH.",
+      "price": 5499,
+      "category": "Ordinateurs · Lenovo",
+      "image": "thinkpad-t14.jpg"
+    },
+    {
+      "name": "Apple Watch Series 9 — Neuf",
+      "description": "Apple Watch Series 9. Offre de démonstration : neuf. Photo indicative du modèle ; prix fictif en DH.",
+      "price": 3499,
+      "category": "Montres · Apple",
+      "image": "apple-watch9.jpg"
+    },
+    {
+      "name": "Samsung Galaxy Watch 6 — Neuf",
+      "description": "Samsung Galaxy Watch 6. Offre de démonstration : neuf. Photo indicative du modèle ; prix fictif en DH.",
+      "price": 2199,
+      "category": "Montres · Samsung",
+      "image": "galaxy-watch6.jpg"
+    },
+    {
+      "name": "Huawei Watch GT 6 — Neuf",
+      "description": "Huawei Watch GT 6. Offre de démonstration : neuf. Photo indicative du modèle ; prix fictif en DH.",
+      "price": 2499,
+      "category": "Montres · Huawei",
+      "image": "huawei-watch-gt6.jpg"
+    },
+    {
+      "name": "Samsung Galaxy S24 — Reconditionné · Excellent état",
+      "description": "Samsung Galaxy S24. Offre de démonstration : reconditionné · excellent état. Photo indicative du modèle ; prix fictif en DH.",
+      "price": 5329,
+      "category": "Smartphones · Samsung",
+      "image": "samsung-s24.jpg"
+    },
+    {
+      "name": "Huawei P60 Pro — Reconditionné · Excellent état",
+      "description": "Huawei P60 Pro. Offre de démonstration : reconditionné · excellent état. Photo indicative du modèle ; prix fictif en DH.",
+      "price": 4099,
+      "category": "Smartphones · Huawei",
+      "image": "huawei-p60.jpg"
+    },
+    {
+      "name": "Oppo Reno 6 Pro+ — Reconditionné · Excellent état",
+      "description": "Oppo Reno 6 Pro+. Offre de démonstration : reconditionné · excellent état. Photo indicative du modèle ; prix fictif en DH.",
+      "price": 2295,
+      "category": "Smartphones · Oppo",
+      "image": "oppo-reno6.jpg"
+    },
+    {
+      "name": "iPhone 15 — Reconditionné · Excellent état",
+      "description": "iPhone 15. Offre de démonstration : reconditionné · excellent état. Photo indicative du modèle ; prix fictif en DH.",
+      "price": 5739,
+      "category": "Smartphones · iPhone",
+      "image": "iphone-15.jpg"
+    },
+    {
+      "name": "MacBook Air M2 — Reconditionné · Excellent état",
+      "description": "MacBook Air M2. Offre de démonstration : reconditionné · excellent état. Photo indicative du modèle ; prix fictif en DH.",
+      "price": 9019,
+      "category": "Ordinateurs · Apple",
+      "image": "macbook-air-m2.jpg"
+    },
+    {
+      "name": "Dell XPS 13 (2017) — Reconditionné · Excellent état",
+      "description": "Dell XPS 13 (2017). Offre de démonstration : reconditionné · excellent état. Photo indicative du modèle ; prix fictif en DH.",
+      "price": 3689,
+      "category": "Ordinateurs · Dell",
+      "image": "dell-xps13.png"
+    },
+    {
+      "name": "Lenovo ThinkPad T14 Gen 2 — Reconditionné · Excellent état",
+      "description": "Lenovo ThinkPad T14 Gen 2. Offre de démonstration : reconditionné · excellent état. Photo indicative du modèle ; prix fictif en DH.",
+      "price": 4509,
+      "category": "Ordinateurs · Lenovo",
+      "image": "thinkpad-t14.jpg"
+    },
+    {
+      "name": "Apple Watch Series 9 — Reconditionné · Excellent état",
+      "description": "Apple Watch Series 9. Offre de démonstration : reconditionné · excellent état. Photo indicative du modèle ; prix fictif en DH.",
+      "price": 2869,
+      "category": "Montres · Apple",
+      "image": "apple-watch9.jpg"
+    },
+    {
+      "name": "Samsung Galaxy Watch 6 — Reconditionné · Excellent état",
+      "description": "Samsung Galaxy Watch 6. Offre de démonstration : reconditionné · excellent état. Photo indicative du modèle ; prix fictif en DH.",
+      "price": 1803,
+      "category": "Montres · Samsung",
+      "image": "galaxy-watch6.jpg"
+    },
+    {
+      "name": "Huawei Watch GT 6 — Reconditionné · Excellent état",
+      "description": "Huawei Watch GT 6. Offre de démonstration : reconditionné · excellent état. Photo indicative du modèle ; prix fictif en DH.",
+      "price": 2049,
+      "category": "Montres · Huawei",
+      "image": "huawei-watch-gt6.jpg"
+    },
+    {
+      "name": "Samsung Galaxy S24 — Reconditionné · Très bon état",
+      "description": "Samsung Galaxy S24. Offre de démonstration : reconditionné · très bon état. Photo indicative du modèle ; prix fictif en DH.",
+      "price": 4549,
+      "category": "Smartphones · Samsung",
+      "image": "samsung-s24.jpg"
+    },
+    {
+      "name": "Huawei P60 Pro — Reconditionné · Très bon état",
+      "description": "Huawei P60 Pro. Offre de démonstration : reconditionné · très bon état. Photo indicative du modèle ; prix fictif en DH.",
+      "price": 3499,
+      "category": "Smartphones · Huawei",
+      "image": "huawei-p60.jpg"
+    },
+    {
+      "name": "Oppo Reno 6 Pro+ — Reconditionné · Très bon état",
+      "description": "Oppo Reno 6 Pro+. Offre de démonstration : reconditionné · très bon état. Photo indicative du modèle ; prix fictif en DH.",
+      "price": 1959,
+      "category": "Smartphones · Oppo",
+      "image": "oppo-reno6.jpg"
+    },
+    {
+      "name": "iPhone 15 — Reconditionné · Très bon état",
+      "description": "iPhone 15. Offre de démonstration : reconditionné · très bon état. Photo indicative du modèle ; prix fictif en DH.",
+      "price": 4899,
+      "category": "Smartphones · iPhone",
+      "image": "iphone-15.jpg"
+    },
+    {
+      "name": "MacBook Air M2 — Reconditionné · Très bon état",
+      "description": "MacBook Air M2. Offre de démonstration : reconditionné · très bon état. Photo indicative du modèle ; prix fictif en DH.",
+      "price": 7699,
+      "category": "Ordinateurs · Apple",
+      "image": "macbook-air-m2.jpg"
+    },
+    {
+      "name": "Dell XPS 13 (2017) — Reconditionné · Très bon état",
+      "description": "Dell XPS 13 (2017). Offre de démonstration : reconditionné · très bon état. Photo indicative du modèle ; prix fictif en DH.",
+      "price": 3149,
+      "category": "Ordinateurs · Dell",
+      "image": "dell-xps13.png"
+    },
+    {
+      "name": "Lenovo ThinkPad T14 Gen 2 — Reconditionné · Très bon état",
+      "description": "Lenovo ThinkPad T14 Gen 2. Offre de démonstration : reconditionné · très bon état. Photo indicative du modèle ; prix fictif en DH.",
+      "price": 3849,
+      "category": "Ordinateurs · Lenovo",
+      "image": "thinkpad-t14.jpg"
+    },
+    {
+      "name": "Apple Watch Series 9 — Reconditionné · Très bon état",
+      "description": "Apple Watch Series 9. Offre de démonstration : reconditionné · très bon état. Photo indicative du modèle ; prix fictif en DH.",
+      "price": 2449,
+      "category": "Montres · Apple",
+      "image": "apple-watch9.jpg"
+    },
+    {
+      "name": "Samsung Galaxy Watch 6 — Reconditionné · Très bon état",
+      "description": "Samsung Galaxy Watch 6. Offre de démonstration : reconditionné · très bon état. Photo indicative du modèle ; prix fictif en DH.",
+      "price": 1539,
+      "category": "Montres · Samsung",
+      "image": "galaxy-watch6.jpg"
+    },
+    {
+      "name": "Huawei Watch GT 6 — Reconditionné · Très bon état",
+      "description": "Huawei Watch GT 6. Offre de démonstration : reconditionné · très bon état. Photo indicative du modèle ; prix fictif en DH.",
+      "price": 1749,
+      "category": "Montres · Huawei",
+      "image": "huawei-watch-gt6.jpg"
+    }
+  ]
+}

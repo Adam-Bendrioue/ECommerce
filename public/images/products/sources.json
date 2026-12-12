@@ -1,0 +1,123 @@
+{
+  "samsung-s24.jpg": {
+    "model": "Samsung Galaxy S24",
+    "file": "samsung-s24.jpg",
+    "author": "Mediazone / Samsung",
+    "license": "Droits réservés - autorisation à vérifier",
+    "license_url": "",
+    "source": "https://www.mediazone.ma/product/images/15437-WDk4PN92/samsung-galaxy-s24-maroc.webp",
+    "url": "https://www.mediazone.ma/product/images/15437-WDk4PN92/samsung-galaxy-s24-maroc.webp",
+    "original": "https://www.mediazone.ma/product/images/15437-WDk4PN92/samsung-galaxy-s24-maroc.webp",
+    "fallback": "phone"
+  },
+  "huawei-p60.jpg": {
+    "model": "Huawei P60 Pro",
+    "file": "huawei-p60.jpg",
+    "author": "Huawei",
+    "license": "Droits réservés - autorisation à vérifier",
+    "license_url": "",
+    "source": "https://consumer.huawei.com/ph/phones/p60-pro/buy/",
+    "url": "https://www.iris.ma/148768-large_default/huawei-p60-pro.jpg",
+    "original": "https://consumer.huawei.com/dam/content/dam/huawei-cbg-site/common/mkt/pdp/admin-image/phones/p60-pro/rococo-pearl.png",
+    "fallback": "phone"
+  },
+  "oppo-reno6.jpg": {
+    "model": "Oppo Reno 6 Pro+",
+    "file": "oppo-reno6.jpg",
+    "author": "OPPO",
+    "license": "Droits réservés - autorisation à vérifier",
+    "license_url": "",
+    "source": "https://www.oppo.com/cn/smartphones/series-reno/reno6-pro-plus/specs/",
+    "url": "https://www.iris.ma/151120-large_default/oppo-reno6-pro-5g.jpg",
+    "original": "https://www.oppo.com/content/dam/oppo/cn/mkt/smartphones/series-reno/reno6-series/reno6-pro-plus-specs.png",
+    "fallback": "phone"
+  },
+  "iphone-15.jpg": {
+    "model": "iPhone 15",
+    "file": "iphone-15.jpg",
+    "author": "Mediazone / Apple",
+    "license": "Droits réservés - autorisation à vérifier",
+    "license_url": "",
+    "source": "https://www.mediazone.ma/product/images/14645-GwYE7GqK/apple-iphone-15-256go-jaune-maroc.webp",
+    "url": "https://www.mediazone.ma/product/images/14645-GwYE7GqK/apple-iphone-15-256go-jaune-maroc.webp",
+    "original": "https://www.mediazone.ma/product/images/14645-GwYE7GqK/apple-iphone-15-256go-jaune-maroc.webp",
+    "fallback": "phone"
+  },
+  "macbook-air-m2.jpg": {
+    "model": "MacBook Air M2",
+    "file": "macbook-air-m2.jpg",
+    "author": "Apple",
+    "license": "Droits réservés - autorisation à vérifier",
+    "license_url": "",
+    "source": "https://www.apple.com/newsroom/2022/06/apple-unveils-all-new-macbook-air-supercharged-by-the-new-m2-chip/",
+    "url": "https://www.apple.com/newsroom/images/product/mac/standard/Apple-WWDC22-MacBook-Air-lp-220606.jpg.news_app_ed.jpg",
+    "original": "https://www.apple.com/newsroom/images/product/mac/standard/Apple-WWDC22-MacBook-Air-lp-220606.jpg.news_app_ed.jpg",
+    "fallback": "laptop"
+  },
+  "dell-xps13.png": {
+    "model": "Dell XPS 13 (2017, 9360)",
+    "file": "dell-xps13.png",
+    "author": "Reebelo / Dell",
+    "license": "Droits réservés - autorisation à vérifier",
+    "license_url": "",
+    "source": "https://reebelo.com/collections/dell-xps-13-9360-laptop-13.3-inch",
+    "url": "https://cdn.reebelo.com/pim/products/P-DELLXPS139360LAPTOP133INCH/SIL-image-0.jpg",
+    "original": "https://cdn.reebelo.com/pim/products/P-DELLXPS139360LAPTOP133INCH/SIL-image-0.jpg",
+    "fallback": "laptop"
+  },
+  "thinkpad-t14.jpg": {
+    "model": "Lenovo ThinkPad T14 Gen 2",
+    "file": "thinkpad-t14.jpg",
+    "author": "Iris / Lenovo",
+    "license": "Droits réservés - autorisation à vérifier",
+    "license_url": "",
+    "source": "https://www.iris.ma/12808-ordinateur-portable-lenovo-thinkpad-t14-gen-2-20w0007pfe.html",
+    "url": "https://www.iris.ma/52308-large_default/ordinateur-portable-lenovo-thinkpad-t14-gen-2-20w0007pfe.jpg",
+    "original": "https://www.iris.ma/52308-large_default/ordinateur-portable-lenovo-thinkpad-t14-gen-2-20w0007pfe.jpg",
+    "fallback": "laptop"
+  },
+  "apple-watch9.jpg": {
+    "model": "Apple Watch Series 9",
+    "file": "apple-watch9.jpg",
+    "author": "Mediazone / Apple",
+    "license": "Droits réservés - autorisation à vérifier",
+    "license_url": "",
+    "source": "https://www.mediazone.ma/product/apple-watch-series-9-boitier-41-mm-gps-minuit-maroc",
+    "url": "https://www.mediazone.ma/product/images/14877-ReI9y55C/apple-watch-series-9-boitier-41-mm-gps-minuit-maroc.webp",
+    "original": "https://www.mediazone.ma/product/images/14877-ReI9y55C/apple-watch-series-9-boitier-41-mm-gps-minuit-maroc.webp",
+    "fallback": "watch"
+  },
+  "galaxy-watch6.jpg": {
+    "model": "Samsung Galaxy Watch6",
+    "file": "galaxy-watch6.jpg",
+    "author": "Iris / Samsung",
+    "license": "Droits réservés - autorisation à vérifier",
+    "license_url": "",
+    "source": "https://www.iris.ma/16048-montre-connectee-samsung-galaxy-watch6-bluetooth-44mm.html",
+    "url": "https://loxrbavxiwraisbzbtat.supabase.co/storage/v1/render/image/public/product_media/products/24878/main/n-africa-galaxy-watch6-r945-sm-r940nzkamea-537411576-jpg.webp?resize=contain&width=3840",
+    "original": "https://www.iris.ma/69781-large_default/montre-connectee-samsung-galaxy-watch6-bluetooth-44mm.jpg",
+    "fallback": "watch"
+  },
+  "huawei-watch-gt6.jpg": {
+    "model": "Huawei Watch GT 6",
+    "file": "huawei-watch-gt6.jpg",
+    "author": "Mediazone / Huawei",
+    "license": "Droits réservés - autorisation à vérifier",
+    "license_url": "",
+    "source": "https://www.mediazone.ma/product/huawei-watch-gt-6-46mm-noir-maroc",
+    "url": "https://www.mediazone.ma/product/images/18847-Rx4Y7gyo/huawei-watch-gt-6-46mm-noir-maroc.webp",
+    "original": "https://www.mediazone.ma/product/images/18847-Rx4Y7gyo/huawei-watch-gt-6-46mm-noir-maroc.webp",
+    "fallback": "watch"
+  },
+  "iphone-17-pro-max.png": {
+    "model": "iPhone 17 Pro Max",
+    "file": "iphone-17-pro-max.png",
+    "author": "Iris / Apple",
+    "license": "Droits réservés - autorisation à vérifier",
+    "license_url": "",
+    "source": "https://www.iris.ma/214568-large_default/apple-iphone-17-pro-max-1-to-bleu-intense-mfyx4af-a.jpg",
+    "url": "https://www.iris.ma/214568-large_default/apple-iphone-17-pro-max-1-to-bleu-intense-mfyx4af-a.jpg",
+    "original": "https://www.iris.ma/214568-large_default/apple-iphone-17-pro-max-1-to-bleu-intense-mfyx4af-a.jpg",
+    "fallback": "phone"
+  }
+}
